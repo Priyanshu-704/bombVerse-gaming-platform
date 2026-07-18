@@ -1,0 +1,17 @@
+{
+  "short_name": "BombVerse",
+  "name": "BombVerse Gaming Platform",
+  "description": "Multi-game hub with competitive matchmaking, leaderboard, shop, and battle pass integrations.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#020617",
+  "theme_color": "#22d3ee",
+  "display": "standalone",
+  "orientation": "portrait"
+}
